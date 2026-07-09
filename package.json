@@ -1,0 +1,9 @@
+{
+  "name": "chatbot-personalizado",
+  "version": "1.0.0",
+  "description": "Site institucional com chatbot personalizado",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
